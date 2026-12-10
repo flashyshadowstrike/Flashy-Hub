@@ -37,7 +37,7 @@ The materials are provided “as is,” to the extent permitted by law, without 
 For written permission to use any protected material, contact:
 
 **Flashy Studios**  
-**Email:** [Insert official contact email]
+**Discord:** https://discord.gg/7SC5FDyJkn
 
 ---
 
